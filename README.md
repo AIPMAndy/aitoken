@@ -12,7 +12,7 @@
 
 ### 关于 Muse
 
-发现很多人搞不定目前很火的 Muse：<https://wzyp.cn/item/mx3mya>，可以在这里直接买成品号。
+发现很多人搞不定目前很火的 Muse：<https://wzyp.cn/shop/I4YI17O4>，可以在这里直接买成品号。
 
 但是切记必须美国静态家宽，也就是 ISP；另外优先用指纹浏览器（<https://www.adspower.net/share/CzAoHm>），时区和地址改到美国，网页版使用，不然非常容易封号，别问我咋知道的。
 
