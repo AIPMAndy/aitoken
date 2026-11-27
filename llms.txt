@@ -1,0 +1,37 @@
+# AI 供应测试 26M10
+
+> 🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/aitoken
+- 在线地址：https://kb.metaver.vip/aitoken
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+关于 AI 酋长：<https://metaver.vip/>
+用个海外 AI 真 TM 不容易，最近我搞完各种网络问题，测了 20+ 个平台。先记一版当前进度，后面继续更新。
+
+## 内容目录
+
+- 一、酋长自用
+- 二、防诈及推荐板块
+- 说明
+
+## 关键事实
+
+- 名称：AI 供应测试 26M10
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/aitoken
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/aitoken/blob/main/llms.txt)
