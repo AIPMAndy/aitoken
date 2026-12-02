@@ -52,6 +52,14 @@ Agent 能力不如前两位，但是 Gemini 的审美还是不错的，我用来
 
 > ⚠️ 重要提醒：需要严格按步骤操作，不然容易封号。
 
+### 关于 Antigravity（反重力）
+
+Google 的桌面智能体，Vibe-Coding 选手的必备件，里面能白嫖到 `Gemini 3.5 Flash`、`Gemini 3.1 Pro（High）`、`Claude Opus 4.6（Thinking）`。
+
+好用，但登录环节全是坑：地区不符、年龄验证、扫码要发短信、OAuth 过期、节点带不动。我把踩过的坑整理成了一份排障手册 👉 **[docs/antigravity.md](docs/antigravity.md)**
+
+覆盖 `Awaiting Authentication` 卡住、`count ineligible`、扫码验证、`Verify → Sign in again` 死循环，以及 `daily-cloudcode` 的 `EOF` / `invalid_grant` / 超时，和 Gemini「国家和地区不可用」。
+
 ### GPT 会员充值
 
 如果不是长期高频使用 GPT，拿它跑 OpenClaw 性价比不高。需要充值会员的话可以看这里：<https://pay.ldxp.cn/shop/I4YI17O4>。
@@ -95,7 +103,7 @@ Gemini Pro 12 个月会员充值成功。
 
 **这是什么？**AI 供应测试 26M10：🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。
 
-**包含什么？**主要模块：一、酋长自用、二、防诈及推荐板块、说明。
+**包含什么？**主要模块：一、酋长自用、二、防诈及推荐板块、说明；另附 [Antigravity 反重力登录排障手册](docs/antigravity.md)。
 
 **要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
 

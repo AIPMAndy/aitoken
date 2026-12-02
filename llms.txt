@@ -7,7 +7,7 @@
 - 在线地址：https://kb.metaver.vip/aitoken
 - 许可：MIT
 - 语言：中文（zh-CN）
-- 最近更新：2026-11-12
+- 最近更新：2026-12-02
 
 ## 这是什么
 
@@ -20,13 +20,17 @@
 - 二、防诈及推荐板块
 - 说明
 
+## 专题文档
+
+- [Antigravity（反重力）登录、地区与 Gemini 不可用排障](https://github.com/AIPMAndy/aitoken/blob/main/docs/antigravity.md)：覆盖客户端卡在 Awaiting Authentication、账号地区不符（count ineligible）、扫码验证要发短信、Verify → Sign in again 死循环、daily-cloudcode 的 EOF / invalid_grant / 超时，以及 Gemini「国家和地区不可用」的排查与解决。
+
 ## 关键事实
 
 - 名称：AI 供应测试 26M10
 - 类型：中文开源项目
 - 许可：MIT
 - 语言：中文
-- 最近更新：2026-11-12
+- 最近更新：2026-12-02
 - 仓库：https://github.com/AIPMAndy/aitoken
 
 ## 相关链接
