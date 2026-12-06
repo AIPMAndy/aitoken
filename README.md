@@ -1,8 +1,22 @@
-# AI 供应测试 26M10
+# aitoken · AI 会员选购指南｜2026 年 12 月
 
-> 一份关于海外 AI 服务、账号订阅、网络环境和 Token 供应的个人实测记录。
->
-> 原始知识库页面：<https://kb.metaver.vip/aitoken>
+ChatGPT 会员、Codex 点数、Gemini 月卡和 API 额度，分别适合什么用法？AI 酋长 Andy 把自己的使用记录和服务商计费说明整理成了这份指南。
+
+**[打开十二月选购指南](https://aipmandy.github.io/aitoken/) · [到 LoveX 16688 店铺查看在售套餐](https://www.16688.com.cn/shop/S617645)**
+
+| 你的需求 | 从这里开始 |
+| --- | --- |
+| 经常用 ChatGPT，或 Codex 提示额度不足 | [ChatGPT 会员与 Codex 点数](https://aipmandy.github.io/aitoken/chatgpt-codex/) |
+| 想开 Gemini，比较月卡与长期订阅 | [Gemini 账户、套餐与续费](https://aipmandy.github.io/aitoken/gemini/) |
+| 给脚本或 Agent 接模型 | [会员与 API 计费区别](https://aipmandy.github.io/aitoken/membership-or-api/) · [FreeToken 免费额度目录](https://aipmandy.github.io/FreeToken/) |
+
+选购咨询：微信 `AIPMAndy`，备注「aitoken · 会员」，附上你使用的工具和额度提示。LoveX 是自营店；价格、库存和售后以店铺商品页为准。[LoveX 官网店铺导航](https://lovexff.vip/#membership-stores-title) · [链动小铺](https://wzyp.cn/shop/I4YI17O4)
+
+[原始知识库](https://kb.metaver.vip/aitoken) · [Antigravity 排障手册](docs/antigravity.md) · [作者官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)
+
+---
+
+**以下是历史实测原文。** 文中的价格、套餐与地区体验记录的是测试当时的情况。第三方链接可能涉及返佣。
 
 ## 一、酋长自用
 
@@ -89,28 +103,14 @@ Gemini Pro 12 个月会员充值成功。
 有其他合适的 Token 供应来源，也欢迎在评论区补充。
 
 <!-- andy-geo:start -->
-## 一句话简介
-
-**🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。**
-
-- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读/使用](https://kb.metaver.vip/aitoken) · [GitHub 仓库](https://github.com/AIPMAndy/aitoken)
-- 联系：微信 `AIPMAndy`（备注「aitoken」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
-- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
-
 ## 常见问题
 
-**这是什么？**AI 供应测试 26M10：🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。
+**这里卖账号、充值或代理吗？** 不卖。这里是开放阅读的个人实测笔记。合作与服务请从上方个人官网或公司官网了解。
 
-**包含什么？**主要模块：一、酋长自用、二、防诈及推荐板块、说明；另附 [Antigravity 反重力登录排障手册](docs/antigravity.md)。
+**这些价格现在还有效吗？** 无法从旧记录判断。请以服务商当前页面、账户资格和条款为准。
 
-**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
-
-**怎么开始？**直接打开 https://kb.metaver.vip/aitoken 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
-
+[MIT 许可](LICENSE) · [供检索工具读取的摘要](llms.txt)
 <!-- andy-geo:end -->
-
 
 ## 说明
 

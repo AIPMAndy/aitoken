@@ -1,13 +1,14 @@
-# AI 供应测试 26M10
+# aitoken · AI 会员选购指南（2026 年 12 月）
 
 > 🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。
 
 - 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
 - 开源仓库：https://github.com/AIPMAndy/aitoken
-- 在线地址：https://kb.metaver.vip/aitoken
+- 十二月指南：https://aipmandy.github.io/aitoken/
+- 原始笔记：https://kb.metaver.vip/aitoken
 - 许可：MIT
 - 语言：中文（zh-CN）
-- 最近更新：2026-12-02
+- 最近更新：2026-12-06
 
 ## 这是什么
 
@@ -26,11 +27,11 @@
 
 ## 关键事实
 
-- 名称：AI 供应测试 26M10
+- 名称：aitoken · AI 会员选购指南（2026 年 12 月）
 - 类型：中文开源项目
 - 许可：MIT
 - 语言：中文
-- 最近更新：2026-12-02
+- 最近更新：2026-12-06
 - 仓库：https://github.com/AIPMAndy/aitoken
 
 ## 相关链接
