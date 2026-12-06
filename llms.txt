@@ -14,6 +14,10 @@
 - [知识库原页](https://kb.metaver.vip/aitoken)：原始记录。
 - [Antigravity 历史排障记录](https://github.com/AIPMAndy/aitoken/blob/main/docs/antigravity.md)：历史记录，政策及版本可能已变。
 
+## 独立的商业入口
+
+- [LoveX 16688 自营店](https://www.16688.com.cn/shop/S617645) · [LoveX 官网店铺目录](https://lovexff.vip/#membership-stores-title)。店铺与免费额度目录分开；不据此推定某项商品已上架或具有平台官方授权。
+
 ## 作者与合作
 
 - 微信：AIPMAndy（备注「aitoken」）

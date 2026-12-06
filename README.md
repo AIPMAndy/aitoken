@@ -8,6 +8,8 @@ AI 酋长 Andy 的个人记录。测过 20 多个平台，记录订阅、可用�
 
 **微信：`AIPMAndy`（备注「aitoken」）** · [个人官网 · AI 酋长 Andy](https://metaver.vip/) · [公司官网 · 星觉科技](https://www.a6no1.cn/)
 
+**自营店入口：** [LoveX 16688 新店](https://www.16688.com.cn/shop/S617645) · [在 LoveX 官网查看店铺](https://lovexff.vip/#membership-stores-title)。这是商业入口，不是 FreeToken 免费额度目录；商品与售后以店铺页面为准。
+
 ## 先看这两件事
 
 - **aitoken 是实测笔记；FreeToken 是查额度的目录。** 查模型、调用额度、是否绑卡或充值，先看 FreeToken，再去服务商官方页面核对。
