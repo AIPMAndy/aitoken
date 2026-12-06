@@ -1,8 +1,17 @@
-# AI 供应测试 26M10
+# aitoken｜AI 服务、账号与 Token 实测笔记
 
-> 一份关于海外 AI 服务、账号订阅、网络环境和 Token 供应的个人实测记录。
->
-> 原始知识库页面：<https://kb.metaver.vip/aitoken>
+AI 酋长 Andy 的个人记录。测过 20 多个平台，记录订阅、可用性、网络与踩坑经历。以下是过去的测试，不是今天的报价或可用承诺。
+
+**[查官方免费 API 额度 → FreeToken](https://aipmandy.github.io/FreeToken/)**
+
+[读知识库原页](https://kb.metaver.vip/aitoken) · [查看 Antigravity 历史排障记录](docs/antigravity.md)
+
+**微信：`AIPMAndy`（备注「aitoken」）** · [个人官网 · AI 酋长 Andy](https://metaver.vip/) · [公司官网 · 星觉科技](https://www.a6no1.cn/)
+
+## 先看这两件事
+
+- **aitoken 是实测笔记；FreeToken 是查额度的目录。** 查模型、调用额度、是否绑卡或充值，先看 FreeToken，再去服务商官方页面核对。
+- **官方订阅、官方 API 和第三方中转不是一回事。** 历史价格、地区可用性和账号策略会变。优先选官方入口；原笔记中的第三方链接可能涉及返佣，并非当前采购推荐或平台授权证明。
 
 ## 一、酋长自用
 
@@ -89,28 +98,14 @@ Gemini Pro 12 个月会员充值成功。
 有其他合适的 Token 供应来源，也欢迎在评论区补充。
 
 <!-- andy-geo:start -->
-## 一句话简介
-
-**🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。**
-
-- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读/使用](https://kb.metaver.vip/aitoken) · [GitHub 仓库](https://github.com/AIPMAndy/aitoken)
-- 联系：微信 `AIPMAndy`（备注「aitoken」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
-- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
-
 ## 常见问题
 
-**这是什么？**AI 供应测试 26M10：🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。
+**这里卖账号、充值或代理吗？** 不卖。这里是开放阅读的个人实测笔记。合作与服务请从上方个人官网或公司官网了解。
 
-**包含什么？**主要模块：一、酋长自用、二、防诈及推荐板块、说明；另附 [Antigravity 反重力登录排障手册](docs/antigravity.md)。
+**这些价格现在还有效吗？** 无法从旧记录判断。请以服务商当前页面、账户资格和条款为准。
 
-**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
-
-**怎么开始？**直接打开 https://kb.metaver.vip/aitoken 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
-
+[MIT 许可](LICENSE) · [供检索工具读取的摘要](llms.txt)
 <!-- andy-geo:end -->
-
 
 ## 说明
 
