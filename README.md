@@ -2,7 +2,7 @@
 
 ChatGPT 会员、Codex 点数、Gemini 月卡和 API 额度，分别适合什么用法？AI 酋长 Andy 把自己的使用记录和服务商计费说明整理成了这份指南。
 
-**[打开十二月选购指南](https://aipmandy.github.io/aitoken/) · [到 LoveX 16688 店铺查看在售套餐](https://www.16688.com.cn/shop/S617645)**
+**[打开十二月选购指南](https://aipmandy.github.io/aitoken/) · [到链动小铺查看会员套餐](https://wzyp.cn/shop/I4YI17O4)**
 
 | 你的需求 | 从这里开始 |
 | --- | --- |
@@ -10,7 +10,7 @@ ChatGPT 会员、Codex 点数、Gemini 月卡和 API 额度，分别适合什么
 | 想开 Gemini，比较月卡与长期订阅 | [Gemini 账户、套餐与续费](https://aipmandy.github.io/aitoken/gemini/) |
 | 给脚本或 Agent 接模型 | [会员与 API 计费区别](https://aipmandy.github.io/aitoken/membership-or-api/) · [FreeToken 免费额度目录](https://aipmandy.github.io/FreeToken/) |
 
-选购咨询：微信 `AIPMAndy`，备注「aitoken · 会员」，附上你使用的工具和额度提示。LoveX 是自营店；价格、库存和售后以店铺商品页为准。[LoveX 官网店铺导航](https://lovexff.vip/#membership-stores-title) · [链动小铺](https://wzyp.cn/shop/I4YI17O4)
+选购咨询：微信 `AIPMAndy`，备注「aitoken · 会员」，附上你使用的工具和额度提示。LoveX 是自营店；价格、库存和售后以店铺商品页为准。
 
 [原始知识库](https://kb.metaver.vip/aitoken) · [Antigravity 排障手册](docs/antigravity.md) · [作者官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)
 
