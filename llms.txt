@@ -1,41 +1,26 @@
-# AI 供应测试 26M10
+# aitoken｜AI 服务、账号与 Token 实测笔记
 
-> 🧾 AI 服务、账号订阅、网络环境与 Token 供应的个人实测记录：覆盖 20+ 平台的可用性、价格与踩坑过程，附知识库原始页面。仅为个人测试笔记，不构成采购或合规建议。
+> AI 酋长 Andy 的中文个人记录，覆盖 20 多个平台的订阅、可用性、网络与踩坑经历。历史体验不等于当前报价、采购建议或平台授权证明。
 
-- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
-- 开源仓库：https://github.com/AIPMAndy/aitoken
-- 在线地址：https://kb.metaver.vip/aitoken
+- 作者：AI 酋长 Andy（AIPMAndy）
 - 许可：MIT
-- 语言：中文（zh-CN）
-- 最近更新：2026-12-02
+- 语言：zh-CN
+- 导航更新：2026-12-06；不是重新实测全部服务
 
-## 这是什么
+## 阅读入口
 
-关于 AI 酋长：<https://metaver.vip/>
-用个海外 AI 真 TM 不容易，最近我搞完各种网络问题，测了 20+ 个平台。先记一版当前进度，后面继续更新。
+- [GitHub 项目](https://github.com/AIPMAndy/aitoken)：实测笔记与项目说明。
+- [FreeToken 免费 API 额度目录](https://aipmandy.github.io/FreeToken/)：查官方免费额度和限制；实际资格与规则以服务商官方为准。
+- [知识库原页](https://kb.metaver.vip/aitoken)：原始记录。
+- [Antigravity 历史排障记录](https://github.com/AIPMAndy/aitoken/blob/main/docs/antigravity.md)：历史记录，政策及版本可能已变。
 
-## 内容目录
+## 独立的商业入口
 
-- 一、酋长自用
-- 二、防诈及推荐板块
-- 说明
+- [LoveX 16688 自营店](https://www.16688.com.cn/shop/S617645) · [LoveX 官网店铺目录](https://lovexff.vip/#membership-stores-title)。店铺与免费额度目录分开；不据此推定某项商品已上架或具有平台官方授权。
 
-## 专题文档
+## 作者与合作
 
-- [Antigravity（反重力）登录、地区与 Gemini 不可用排障](https://github.com/AIPMAndy/aitoken/blob/main/docs/antigravity.md)：覆盖客户端卡在 Awaiting Authentication、账号地区不符（count ineligible）、扫码验证要发短信、Verify → Sign in again 死循环、daily-cloudcode 的 EOF / invalid_grant / 超时，以及 Gemini「国家和地区不可用」的排查与解决。
-
-## 关键事实
-
-- 名称：AI 供应测试 26M10
-- 类型：中文开源项目
-- 许可：MIT
-- 语言：中文
-- 最近更新：2026-12-02
-- 仓库：https://github.com/AIPMAndy/aitoken
-
-## 相关链接
-
-- [作者官网](https://metaver.vip/)
-- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
-- [开源总目录](https://aipmandy.github.io/)
-- [机器可读摘要](https://github.com/AIPMAndy/aitoken/blob/main/llms.txt)
+- 微信：AIPMAndy（备注「aitoken」）
+- [个人官网](https://metaver.vip/)
+- [公司官网](https://www.a6no1.cn/)
+- 本仓库不提供账号、充值或代理服务；历史链接可能涉及返佣。
