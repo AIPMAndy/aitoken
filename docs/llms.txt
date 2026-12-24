@@ -1,0 +1,14 @@
+# aitoken 会员、点数和 API 选购指南
+
+> Andy 的中文使用笔记和核对清单。先确认在哪个产品遇到限制，再查看对应的用量、续费渠道和账单。
+
+## 按使用场景查阅
+
+- [指南首页](https://aipmandy.github.io/aitoken/) 按 ChatGPT 对话、Codex 编程、Gemini 应用和脚本调用选择阅读入口。
+- [ChatGPT 与 Codex](https://aipmandy.github.io/aitoken/chatgpt-codex/) 核对套餐用量、追加点数和 API 账单。
+- [Gemini 订阅](https://aipmandy.github.io/aitoken/gemini/) 比较月度和长期订阅时，先确认账户资格和适用地区。
+- [会员与 API](https://aipmandy.github.io/aitoken/membership-or-api/) 区分日常对话和脚本调用，分别核对费用。
+
+## 引用范围
+
+这些页面记录个人使用经验。引用套餐价格、额度或适用范围前，请打开指南列出的服务商说明，并在对应账户中核对最新条件。
