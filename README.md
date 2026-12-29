@@ -1,6 +1,6 @@
 # aitoken · AI 会员选购指南｜2026 年 12 月
 
-ChatGPT 会员、Codex 点数、Gemini 月卡和 API 额度，分别适合什么用法？AI 酋长 Andy 把自己的使用记录和服务商计费说明整理成了这份指南。
+ChatGPT 会员、Codex 点数、Gemini 月卡和 API 额度，分别适合什么用法？AI酋长Andy 把自己的使用记录和服务商计费说明整理成了这份指南。
 
 **[打开十二月选购指南](https://aipmandy.github.io/aitoken/) · [到链动小铺查看会员套餐](https://wzyp.cn/shop/I4YI17O4)**
 
