@@ -57,6 +57,17 @@
   }
 ]</script>
 <link rel="stylesheet" href="./style.css">
+<link rel="describedby" type="application/json" href="guide.json" title="只读检索说明 · Read-only guide">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPageElement","@id":"https://aipmandy.github.io/aitoken/#quick-answer","url":"https://aipmandy.github.io/aitoken/#quick-answer","name":"我有 ChatGPT 会员，脚本调用 API 会从会员里扣吗？","text":"ChatGPT 订阅和 API 平台分别计费。脚本使用 OpenAI API 时，应查对应组织的 API 账单。即使订阅附赠了 API 额度，也要单独确认适用组织、有效期与余额。","inLanguage":"zh-CN","citation":["https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform","https://aipmandy.github.io/aitoken/membership-or-api/","https://aipmandy.github.io/aitoken/chatgpt-codex/"]}</script>
+<style>
+#quick-answer{color:#1b3729;background:#f0f1db;border-left:4px solid #0e553f;margin:28px 0;padding:20px clamp(16px,2.5vw,28px);text-align:left;scroll-margin-top:18px;overflow-wrap:anywhere;min-width:0}
+#quick-answer h2{color:#1b3729;font-size:clamp(19px,1.55vw,23px);line-height:1.38;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}
+#quick-answer p{font-size:16px;line-height:1.7;margin:0;max-width:78ch;color:#1b3729}
+#quick-answer .guide-links{display:flex;gap:0 22px;flex-wrap:wrap;padding-top:8px}
+#quick-answer a{font-size:14px;line-height:1.4;font-weight:600;display:inline-flex;align-items:center;min-height:44px;color:#0e553f;text-decoration:underline;text-underline-offset:.22em}
+#quick-answer a:focus-visible{outline:3px solid #0e553f;outline-offset:3px}
+@media (scripting:none){#language,button[data-copy],.keys,.desk{display:none}.chooser{display:block;min-height:0}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main"><span data-en="Skip to content">跳到正文</span></a>
@@ -66,6 +77,7 @@
 <div><div class="edition">FIELD NOTES &nbsp; / &nbsp; DEC 2026</div>
 <h1><span data-en="Plan, credits">会员、点数，</span><br><span data-en="or API?">还是 API？</span></h1>
 <p><span data-en="Where did you hit a usage limit?">先选你碰到用量限制的地方。</span></p>
+<noscript><a href="#guides">直接查阅三份指南</a> · <a href="membership-or-api/">查询 API 计费方式</a></noscript>
 <div class="keys" role="group" aria-label="按使用场景选择" data-label="Choose a task">
 <button data-task="chat" aria-pressed="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h14A2.5 2.5 0 0 1 21.5 6v9a2.5 2.5 0 0 1-2.5 2.5h-8L5 21v-3.5A2.5 2.5 0 0 1 2.5 15V6A2.5 2.5 0 0 1 5 3.5Z M7 9h10 M7 13h6"/></svg> <span data-en="ChatGPT chats">ChatGPT 对话</span></button>
 <button data-task="code" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6 6-6 6 M12 18h9"/></svg> <span data-en="Codex coding">Codex 编程</span></button>
@@ -81,6 +93,11 @@
 <a class="go" id="action" href="chatgpt-codex/"><span data-en="Read the guide">读选购指南</span> →</a>
 <div class="strip"><div aria-hidden="true"></div><button class="share" type="button" data-copy="link"><span data-en="Copy link">复制链接</span></button></div>
 </div></div></section>
+<aside id="quick-answer" aria-labelledby="quick-question">
+<h2 id="quick-question"><span data-en="Does my ChatGPT plan pay for scripts using the API?">我有 ChatGPT 会员，脚本调用 API 会从会员里扣吗？</span></h2>
+<p><span data-en="ChatGPT subscriptions and the API platform have separate billing. For scripts, check the API organization. Promotional API credits may have their own eligibility, expiry and balance.">ChatGPT 订阅和 API 平台分别计费。脚本使用 OpenAI API 时，应查对应组织的 API 账单。即使订阅附赠了 API 额度，也要单独确认适用组织、有效期与余额。</span></p>
+<div class="guide-links"><a href="https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform"><span data-en="OpenAI billing guide">OpenAI 计费说明</span></a> <a href="membership-or-api/"><span data-en="Plans &amp; API">会员与 API</span></a> <a href="chatgpt-codex/"><span data-en="ChatGPT &amp; Codex">ChatGPT 与 Codex</span></a> <a href="llms.txt"><span data-en="Reading guide (ZH)">检索说明</span></a> <a href="guide.json"><span data-en="Read-only JSON">机器可读 JSON</span></a></div>
+</aside>
 <section id="guides"><h2><span data-en="Three buying guides">三份选购指南</span></h2>
 <div class="list"><a href="chatgpt-codex/"><b>01</b><strong>ChatGPT &amp; Codex</strong><span><span data-en="Plan limits, extra credits and API bills">套餐用量、追加点数和 API 账单</span></span> ↗</a>
 <a href="gemini/"><b>02</b><strong>Gemini</strong><span><span data-en="Monthly plans, annual plans and eligibility">月卡、长期订阅与账户资格</span></span> ↗</a>

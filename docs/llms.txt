@@ -2,6 +2,20 @@
 
 > Andy 的中文使用笔记和核对清单。先确认在哪个产品遇到限制，再查看对应的用量、续费渠道和账单。
 
+## 只读检索 · 我有 ChatGPT 会员，脚本调用 API 会从会员里扣吗？
+
+ChatGPT 订阅和 API 平台分别计费。脚本使用 OpenAI API 时，应查对应组织的 API 账单。即使订阅附赠了 API 额度，也要单独确认适用组织、有效期与余额。
+
+- [机器可读使用说明](https://aipmandy.github.io/aitoken/guide.json) · [打开示例](https://aipmandy.github.io/aitoken/?task=api) · [读取示例依据](https://aipmandy.github.io/aitoken/membership-or-api/)
+- 输入示例 `{"task": "api"}`。task 可取 chat、code、gemini、api，按页面所选场景匹配指南。
+- 匹配 `article`。示例结果 `{"task": "api", "guide": "membership-or-api/", "billing": "API"}`。
+- 原页面遇到未知 task 会回到 chat，先核对 task 的四个枚举值。 缺少组织、购买渠道或地区时，不能推断账户余额与价格。
+- 先识别对话、编程、应用或直接 API 调用。只读公开指南，无需提供密钥、账单截图或账号资料。
+- 选购笔记为 2026 年 12 月版。计费关系按 2026-12-29 的官方说明核对，未核对单个账户或具体报价。
+- 依据　[OpenAI 计费说明](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) · [会员与 API](https://aipmandy.github.io/aitoken/membership-or-api/) · [ChatGPT 与 Codex](https://aipmandy.github.io/aitoken/chatgpt-codex/)
+
+只读取公开页面和静态资料即可，无需登录、上传文件或提交申请。示例输入用于筛选或复算，不存在提交接口。
+
 ## 按使用场景查阅
 
 - [指南首页](https://aipmandy.github.io/aitoken/) 按 ChatGPT 对话、Codex 编程、Gemini 应用和脚本调用选择阅读入口。
