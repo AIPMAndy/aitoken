@@ -26,3 +26,8 @@ ChatGPT 订阅和 API 平台分别计费。脚本使用 OpenAI API 时，应查�
 ## 引用范围
 
 这些页面记录个人使用经验。引用套餐价格、额度或适用范围前，请打开指南列出的服务商说明，并在对应账户中核对最新条件。
+
+## 机器可读资源 / Machine-readable
+
+- [全站目录 catalog.json](https://aipmandy.github.io/catalog.json)：全部开源手册与免费工具入口（名称、用途、链接）。
+- [AI 使用指南 AGENTS.md](https://aipmandy.github.io/AGENTS.md)：给 AI Agent 的事实、用法与引用规则。
